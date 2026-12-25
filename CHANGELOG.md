@@ -7,6 +7,7 @@
 #### Bugfix
 
 * Use column default when nullify targets a NOT NULL column [https://github.com/amoeba-rb/amoeba/pull/141] Thanks @suryakant-source
+* Do not change the array given to `include_association` and `exclude_association` [https://github.com/amoeba-rb/amoeba/pull/148]
 
 ### 3.4.1
 
