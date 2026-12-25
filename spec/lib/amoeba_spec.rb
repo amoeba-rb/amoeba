@@ -282,6 +282,15 @@ describe 'amoeba' do
       expect { subject }.to change(Comment, :count).by(3)
     end
 
+    it 'does not change a given array' do
+      associations = %i[comments].freeze
+      ::Post.amoeba { include_association associations }
+      expect { post.amoeba_dup.save! }.to change(Comment, :count).by(3)
+
+      ::Post.fresh_amoeba { exclude_association associations }
+      expect { post.amoeba_dup.save! }.not_to change(Comment, :count)
+    end
+
     it 'does not include associations from a given array with a falsey condition' do
       ::Post.amoeba do
         include_association [:comments], if: :falsey?
