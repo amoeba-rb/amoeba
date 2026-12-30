@@ -11,11 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        ruby_version: [ 3.3, 3.4, '4.0', head ]
+        ruby_version: [ 3.3, 3.4, '4.0', 4.1, head ]
     env:
       BUNDLE_GEMFILE: gemfiles/activerecord_head.gemfile
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
       with:
@@ -30,7 +30,7 @@ jobs:
       BUNDLE_GEMFILE: gemfiles/jruby_activerecord_head.gemfile
       JRUBY_OPTS: --debug
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Ruby
       uses: ruby/setup-ruby@v1
       with:
