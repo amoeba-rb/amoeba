@@ -16,7 +16,7 @@ group :development, :test do
   gem 'rubocop-rspec', '~> 3.10.2'
   gem 'simplecov', '~> 1.2.0'
   gem 'simplecov-lcov', '~> 0.9.0'
-  gem 'sqlite3', '~> 2.9.5', platforms: :mri
+  gem 'sqlite3', '~> 2.10', platforms: :mri
 end
 
 group :local_development do
