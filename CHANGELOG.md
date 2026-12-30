@@ -4,10 +4,14 @@
 
 * Support for [Rich Text](https://guides.rubyonrails.org/action_text_overview.html) fields [https://github.com/amoeba-rb/amoeba/pull/142] Thank you to @goulvench for reporting and @suryakant-source for implementing.
 
-#### Bugfix
+#### Bugfixes
 
 * Use column default when nullify targets a NOT NULL column [https://github.com/amoeba-rb/amoeba/pull/141] Thanks @suryakant-source
 * Do not change the array given to `include_association` and `exclude_association` [https://github.com/amoeba-rb/amoeba/pull/148]
+
+#### Maintenance
+
+* Update testing pipelines to include Ruby 4.1 [https://github.com/amoeba-rb/amoeba/pull/149]
 
 ### 3.4.1
 
